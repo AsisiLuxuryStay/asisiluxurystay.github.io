@@ -123,7 +123,10 @@ function showReservationCart(details) {
   if (!reservationCart || !cartDetails || !checkoutButton) return;
   cartDetails.textContent = details;
   reservationCart.hidden = false;
-  checkoutButton.onclick = () => {
+checkoutButton.onclick = () => {
+    // En esta demo no se realiza cobro real.
+    // Si querés avanzar sin mostrar alert, se puede ocultar el carrito o redirigir.
+    // return window.location.href = 'https://tu-url-de-pago.com';
     alert('Simulación de pago: será dirigido al método seleccionado.');
   };
 }
